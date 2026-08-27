@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400"
+     height="200">
+
+  <rect width="400"
+        height="200"
+        fill="lightblue"/>
+
+  <text x="40"
+        y="110"
+        font-size="30">
+    VisionScope Security Test
+  </text>
+
+  <script>
+    /* Harmless security detection test. */
+  </script>
+
+</svg>

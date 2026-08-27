@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400"
+     height="200"
+     viewBox="0 0 400 200">
+
+  <rect
+    x="0"
+    y="0"
+    width="400"
+    height="200"
+    fill="lightgreen"
+  />
+
+  <circle
+    cx="200"
+    cy="85"
+    r="55"
+    fill="white"
+  />
+
+  <circle
+    cx="180"
+    cy="75"
+    r="8"
+    fill="black"
+  />
+
+  <circle
+    cx="220"
+    cy="75"
+    r="8"
+    fill="black"
+  />
+
+  <path
+    d="M170 105 Q200 130 230 105"
+    fill="none"
+    stroke="black"
+    stroke-width="4"
+  />
+
+  <text
+    x="200"
+    y="175"
+    text-anchor="middle"
+    font-size="22"
+    font-family="Arial"
+  >
+    Normal Image
+  </text>
+
+</svg>
